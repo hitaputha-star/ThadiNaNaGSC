@@ -1,0 +1,12 @@
+{
+  "appId": "com.supun.loragcs",
+  "appName": "LoRa GCS",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
